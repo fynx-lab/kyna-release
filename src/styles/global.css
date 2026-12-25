@@ -216,6 +216,18 @@ h2 em {
   background: oklch(87% 0.09 180);
 }
 
+.button-secondary {
+  border-color: color-mix(in oklch, var(--accent) 55%, var(--line));
+  border-radius: 6px;
+  background: transparent;
+  color: var(--mist);
+}
+
+.button-secondary:hover {
+  background: color-mix(in oklch, var(--accent) 18%, transparent);
+  color: var(--mist);
+}
+
 .text-link {
   min-height: 2.9rem;
   display: inline-flex;

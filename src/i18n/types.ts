@@ -72,6 +72,7 @@ export type LandingCopy = {
     hdr: FeatureCopy;
   };
   install: { eyebrow: string; title: string; body: string; download: string; guide: string };
+  downloadMirror?: { label: string; href: string };
   footer: string;
   screenshots: { add: string };
   paths: { home: string; install: string; docs: string; alternateHome: string; alternateInstall: string };

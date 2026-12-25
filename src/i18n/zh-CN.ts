@@ -5,7 +5,7 @@ export const zhCN: LandingCopy = {
   seo: { title: 'Kyna Player — 纯粹视听，影音臻境。', description: 'Kyna Player 是一款专注于本地播放、字幕、声音控制和电视投放的 Windows 极速媒体播放器。' },
   skip: '跳至内容',
   navigation: { features: '功能', docs: '文档', install: '安装', feedback: '反馈' },
-  hero: { eyebrow: 'Windows 极速媒体播放器', title: '纯粹视听。', accent: '影音臻境。', lead: '下一代 Windows 本地媒体播放器。原生轻量引擎、零广告追踪，完美支持杜比视界与本地 AI 字幕增强。', download: '立即下载 Windows 版', explore: '探索全套黑科技 ↓', note: '安全无毒 · 安装包与 SHA-256 校验码同公布于 GitHub Releases', nowPlaying: '正在播放', screenshot: 'main.webp', screenshotAlt: 'Kyna Player 界面' },
+  hero: { eyebrow: 'Windows 极速媒体播放器', title: '纯粹视听。', accent: '影音臻境。', lead: '下一代 Windows 本地媒体播放器。原生轻量引擎、零广告追踪，完美支持杜比视界与本地 AI 字幕增强。', download: '立即下载 Windows 版', explore: '探索全套黑科技 ↓', note: '安全无毒 · 安装包与 SHA-256 校验码公布于 GitHub Releases，国内可使用 Gitee 镜像', nowPlaying: '正在播放', screenshot: 'main.webp', screenshotAlt: 'Kyna Player 界面' },
   badges: ['⚡ 毫秒级原生渲染', '🎬 杜比视界 & 10-bit HDR', '🛡️ 100% 离线 AI 隐私', '📡 双向 DLNA 视听流转'],
   intro: '重新定义本地影音。摒弃沉重与繁杂，让极致色彩与掌控力触手可及。',
   highlights: [
@@ -138,7 +138,8 @@ export const zhCN: LandingCopy = {
     flexibility: { number: '07', eyebrow: '灵活播放', title: '按你的方式观看。', body: '需要时打开网络媒体，再切换到紧凑的迷你播放器，始终掌握控制权。', screenshot: 'mini.webp', screenshotAlt: 'Kyna Player 迷你播放器' },
     hdr: { number: '08', eyebrow: '杜比视界与 HDR', title: '杜比视界与 10-bit HDR 色彩映射。', body: '原生支持 Dolby Vision (杜比视界) 动态范围与 HDR 10-bit 视频解析，智能色调映射（Tone Mapping）转为 SDR 显示，在普通屏幕上也能呈现真实饱满的色彩与丰富暗部细节。', screenshot: 'dolby-vision.webp', screenshotAlt: 'Kyna Player 杜比视界与 HDR 色彩映射处理' },
   },
-  install: { eyebrow: 'Windows', title: '准备就绪，随时开始。', body: '从 GitHub Releases 下载最新安装程序及其 SHA-256 校验文件。', download: '下载 Kyna Player', guide: '阅读安装指南 →' },
+  install: { eyebrow: 'Windows', title: '准备就绪，随时开始。', body: '从 GitHub Releases 下载最新安装程序及其 SHA-256 校验文件。国内网络可使用 Gitee 镜像，镜像只保留最近 3 个稳定版。', download: '下载 Kyna Player', guide: '阅读安装指南 →' },
+  downloadMirror: { label: 'Gitee 国内镜像', href: 'https://gitee.com/z4none/kyna-release/releases/latest' },
   footer: 'Kyna Player for Windows · 本地媒体，始终留在本地。', screenshots: { add: '添加产品截图' },
   paths: { home: '/zh-CN/', install: '/zh-CN/docs/installation/', docs: '/zh-CN/docs/', alternateHome: '/', alternateInstall: '/docs/installation/' },
 };
