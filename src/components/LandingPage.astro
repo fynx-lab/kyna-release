@@ -1,5 +1,6 @@
 ---
 import type { LandingCopy } from '../i18n/types';
+import { resolveGiteeInstallerUrl } from '../lib/gitee-download';
 import LanguageSelect from './LanguageSelect.astro';
 
 interface Props { copy: LandingCopy; }
@@ -8,7 +9,9 @@ const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//
 const route = (path: string) => asset(path);
 const releaseUrl = 'https://github.com/fynx-dev/kyna-release/releases/latest';
 const issuesUrl = 'https://github.com/fynx-dev/kyna-release/issues';
-const downloadMirror = copy.downloadMirror;
+const downloadMirror = copy.downloadMirror
+  ? { ...copy.downloadMirror, href: (await resolveGiteeInstallerUrl()) ?? copy.downloadMirror.href }
+  : undefined;
 ---
 <a class="skip-link" href="#main">{copy.skip}</a>
 <header class="site-header">

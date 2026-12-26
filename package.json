@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "astro dev --host 127.0.0.1 --port 4300",
     "build": "astro build",
-    "preview": "astro preview --host 127.0.0.1 --port 4300"
+    "preview": "astro preview --host 127.0.0.1 --port 4300",
+    "test": "node --test scripts/test_gitee_download.mjs"
   },
   "devDependencies": {
     "@astrojs/sitemap": "3.7.4",
