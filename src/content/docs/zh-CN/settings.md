@@ -1,7 +1,7 @@
 ---
 title: "设置偏好与故障排查"
 description: "偏好设置中心导航、Windows 文件关联、常见播放故障排查与问题反馈。"
-order: 4
+order: 5
 group: "工具与系统设置"
 ---
 
@@ -18,7 +18,8 @@ group: "工具与系统设置"
 - **通用 (General)**：多语言切换（简体中文/英文/日文/韩文）、多开实例控制、AppData 数据目录一键打开。
 - **播放 (Playback)**：默认打开媒体行为（替换/追加）、自动播放策略与断点记忆。
 - **快捷键 (Hotkeys)**：查看与自定义键盘按键绑定。
-- **文件关联 (Files)**：一键注册系统级视频默认关联，右键菜单显示 `Play with Kyna Player`。
+- **文件关联 (Associations)**：选择并注册系统级的视频与音频默认关联，右键菜单显示 `Play with Kyna Player`。
+- **网络连接 (Network)**：HTTP 代理地址（`主机名:端口`），供启用了代理的网络源加载播放列表与播放 HTTP(S) 流，详见[网络源与在线播放](../network-sources/)。
 
 ![播放列表设置](/assets/images/docs/openfile-playlist-settings.png)
 

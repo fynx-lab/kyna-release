@@ -1,7 +1,7 @@
 ---
 title: "Preferences & Troubleshooting"
 description: "Preferences center, Windows file associations, troubleshooting, and feedback."
-order: 4
+order: 5
 group: "Tools & Settings"
 ---
 
@@ -18,7 +18,8 @@ Customize your player according to your hardware environment and resolve common 
 - **General**: Multi-language switching (Simplified Chinese, English, Japanese, Korean), instance limits, and AppData directory shortcut.
 - **Playback**: Default open behavior (Replace / Append), auto-play next item, and history memory.
 - **Hotkeys**: View and customize keyboard shortcut bindings.
-- **File Associations**: Register system-level default video extensions with the `Play with Kyna Player` context menu.
+- **File Associations**: Choose system-level default video and audio extensions with the `Play with Kyna Player` context menu.
+- **Network**: HTTP proxy address (`host:port`) used by network sources with proxy enabled to load playlists and play HTTP(S) streams; see [Network Sources & Online Playlists](../network-sources/).
 
 ![Playlist Settings](/assets/images/docs/openfile-playlist-settings.png)
 

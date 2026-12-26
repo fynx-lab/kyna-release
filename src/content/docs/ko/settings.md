@@ -1,7 +1,7 @@
 ---
 title: "환경설정 및 문제 해결"
 description: "설정 센터 안내, Windows 파일 연결, 문제 해결 및 피드백."
-order: 4
+order: 5
 group: "도구 및 시스템 설정"
 ---
 
@@ -18,7 +18,8 @@ group: "도구 및 시스템 설정"
 - **일반 (General)**: 다국어 전환(간체 중국어, 영어, 일본어, 한국어), 다중 실행 제한, AppData 폴더 바로가기.
 - **재생 (Playback)**: 파일 열기 동작(교체 / 추가), 자동 재생 정책 및 재생 기록 기억.
 - **단축키 (Hotkeys)**: 키보드 단축키 바인딩 확인 및 커스텀.
-- **파일 연결 (Files)**: 비디오 확장자 기본 연결 등록 및 우클릭 메뉴에 `Play with Kyna Player` 추가.
+- **파일 연결 (Associations)**: 비디오와 오디오 확장자의 기본 연결을 선택하여 등록하고 우클릭 메뉴에 `Play with Kyna Player`를 추가합니다.
+- **네트워크 연결 (Network)**: HTTP 프록시 주소(`호스트:포트`)로, 프록시를 활성화한 네트워크 소스의 목록 불러오기와 HTTP(S) 스트림 재생에 사용합니다. 자세한 내용은 [네트워크 소스와 온라인 재생](../network-sources/)을 참고하세요.
 
 ![재생목록 설정](/assets/images/docs/openfile-playlist-settings.png)
 

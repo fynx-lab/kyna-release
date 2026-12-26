@@ -37,7 +37,7 @@ group: "Getting Started"
 - **Floating Control Bar**
   Integrates progress bar, hover thumbnail previews, playback speed, loop modes, and quick tool shortcuts.
 - **Right Sidebar**
-  Quickly toggle Playlist, Subtitle tracks, Audio enhancements, and Video filters.
+  Quickly toggle Playlist, Subtitle tracks, Audio enhancements, and Video filters; the rail on its left switches between Playlist, Network sources and History.
 
 ---
 
@@ -49,5 +49,7 @@ group: "Getting Started"
   Simply drag video files, audio tracks, or entire TV season folders directly into the player window.
 - **Keyboard Shortcut**
   Press <kbd>O</kbd> to bring up the Windows file dialog to select media files.
-- **Network Stream URL**
-  Select "Open URL" from the menu to play HTTP/HTTPS direct links, HLS (`.m3u8`), or RTMP live streams.
+- **Network Sources & Online Playback**
+  Open **Network sources** on the sidebar rail and add an M3U/M3U8 playlist URL or a local file to browse channels by group and play live streams; see [Network Sources & Online Playlists](../network-sources/).
+- **Open URL**
+  Select "Open URL" from the open menu to play HTTP/HTTPS direct links, HLS (`.m3u8`), RTSP or RTMP addresses directly.

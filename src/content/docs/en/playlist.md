@@ -16,11 +16,13 @@ Effortlessly manage large collections of TV dramas, anime series, and music trac
 ![Playlist Sidebar](/assets/images/docs/player-playlist.png)
 
 - **Open Playlist**
-  Click the `📑 Playlist` button on the control bar to open the sidebar.
+  Click the `📑 Playlist` button on the control bar to open the sidebar; the rail on its left switches between Playlist, Network sources and History.
 - **Drag to Reorder**
   Drag items up and down in the list to reorder playback immediately.
 - **Save & Export**
   Export playlists as universal UTF-8 `.m3u8` files with relative paths that stay valid when moved.
+- **Online Lists**
+  For remote or local M3U/M3U8 playlists use network sources; see [Network Sources & Online Playlists](../network-sources/).
 
 ---
 
@@ -37,5 +39,6 @@ Dragging a TV series folder into the player brings up the import dialog:
 
 ## 🕒 Recent History & Resume
 
-- **Playback Resume**: Records exact exit timestamps for instant, seamless resuming.
-- **File Management**: Locate files in File Explorer or remove entries right from the list.
+- **History Entry**: Open **History** on the sidebar rail to view recently played items (up to 500). Local files are recorded when playback starts.
+- **Playback Resume**: Keeps the last playback position for instant, seamless resuming.
+- **File Management**: Remove single entries with **Remove from recent files**, or clear the list with **Clear recent** at the top right.
