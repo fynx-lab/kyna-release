@@ -20,6 +20,7 @@ group: "ツールとシステム設定"
 - **ショートカット (Hotkeys)**: キーボード操作の確認とカスタマイズ。
 - **ファイルの関連付け (Associations)**: 動画と音声ファイルの既定の関連付けを選択して登録し、右クリックメニューに `Play with Kyna Player` を追加。
 - **ネットワーク接続 (Network)**: HTTP プロキシアドレス（`ホスト名:ポート`）。プロキシを有効にしたネットワークソースのプレイリスト読み込みと HTTP(S) ストリーム再生に使用します。詳しくは [ネットワークソースとオンライン再生](../network-sources/) を参照してください。
+- **クラウドドライブ (Cloud drives)**: OpenList エンジンの設定、公式ダウンロードまたはローカル openlist.exe の選択、独立したプロキシスイッチ、クラウドアカウント管理を行えます（[クラウドドライブと OpenList](../cloud-drives/) を参照）。
 
 ![プレイリスト設定](/assets/images/docs/openfile-playlist-settings.png)
 

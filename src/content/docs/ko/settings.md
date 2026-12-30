@@ -20,6 +20,7 @@ group: "도구 및 시스템 설정"
 - **단축키 (Hotkeys)**: 키보드 단축키 바인딩 확인 및 커스텀.
 - **파일 연결 (Associations)**: 비디오와 오디오 확장자의 기본 연결을 선택하여 등록하고 우클릭 메뉴에 `Play with Kyna Player`를 추가합니다.
 - **네트워크 연결 (Network)**: HTTP 프록시 주소(`호스트:포트`)로, 프록시를 활성화한 네트워크 소스의 목록 불러오기와 HTTP(S) 스트림 재생에 사용합니다. 자세한 내용은 [네트워크 소스와 온라인 재생](../network-sources/)을 참고하세요.
+- **클라우드 드라이브 (Cloud drives)**: OpenList 엔진 설정, 공식 다운로드 또는 로컬 openlist.exe 선택, 독립 프록시 스위치 설정, 클라우드 계정 관리를 할 수 있습니다([클라우드 드라이브 및 OpenList](../cloud-drives/) 참고).
 
 ![재생목록 설정](/assets/images/docs/openfile-playlist-settings.png)
 

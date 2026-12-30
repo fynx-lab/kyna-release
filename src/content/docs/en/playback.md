@@ -32,9 +32,23 @@ Kyna Player features an ultra-responsive playback engine with sub-frame seek pre
 ![Timeline Thumbnail Preview](/assets/images/features/thumbnails.webp)
 
 - **Hover Thumbnails**
-  Hover anywhere across the timeline to instantly preview keyframe scenes and timestamps.
+  Hover anywhere across the timeline to preview keyframe scenes and timestamps. Local files, network sources, and cloud/online streams are supported; loading shows "Loading preview…".
+- **Cached Posters & Sprite Sheets**
+  While paused and idle, Kyna generates thumbnail sprite sheets and posters for long videos in the background; playlist and cloud drive rows show cached covers without fetching them again.
 - **Precision Stepping**
   Press arrow keys <kbd>→</kbd> / <kbd>←</kbd> to jump forward or backward smoothly.
+
+---
+
+## 🖼️ Full Thumbnail Overview
+
+![Thumbnail overview page (screenshot placeholder)](/assets/images/docs/thumbnail-overview.png)
+
+- For **local videos at least 3 minutes long**, a grid-icon **Thumbnail overview** button appears next to the **Thumbnails** button on the left side of the control bar.
+- Click it to open a full-page overview covering the playback area: roughly one evenly sampled frame every 10 seconds, up to 64 thumbnails, arranged in 2–7 responsive columns with scrolling.
+- The thumbnail matching the current playback position is highlighted; click any thumbnail to jump to that time and close the overview.
+- Close the overview with the Back button at the top left or <kbd>Esc</kbd>; the page blocks clicks and wheel events so controls underneath are never triggered accidentally.
+- Short videos (under 3 minutes), audio-only files, and media limited to the inline timeline strip do not show the overview button and keep the original thumbnail strip button. The full overview currently targets long local videos; cloud and online streams use hover previews and cached covers.
 
 ---
 
@@ -45,3 +59,11 @@ Click the loop icon on the right side of the control bar to cycle modes:
 - 🔂 **Repeat Single**: Repeats the current video endlessly for dance/skills practice.
 - 🔀 **Shuffle**: Plays list items in random order for music libraries.
 - ➡️ **Sequential**: Plays sequentially and stops at the end of the list.
+
+---
+
+## 🖥️ Fullscreen & Continuous Playback
+
+- Press <kbd>F</kbd> or double-click the video to enter / exit fullscreen; press <kbd>Esc</kbd> to close an open layer or exit fullscreen.
+- When a video ends in fullscreen and playback automatically advances to the next file, **fullscreen stays active** instead of dropping back to windowed mode between files. Loop all and repeat one also keep fullscreen.
+- Manually stopping playback or a playback error exits fullscreen as before.

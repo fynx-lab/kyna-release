@@ -16,3 +16,14 @@
 | **05 AI 字幕工作流 (Subtitles)** | `subtitle-transcript.png`<br>`subtitle-translate.png` | 718×678 | 对话框 | 2 图扑克牌叠层 + Tab 切换 | 本地 Whisper 离线语音转录与 AI 多语种翻译 |
 | **06 无线投放 (Casting)** | `cast_send.png`<br>`cast_recv.png` | 1046×801 / 1126×627 | 宽屏 | 2 图扑克牌叠层 + Tab 切换 | 一键发现投屏至大屏 TV，以及本机作为接收端就绪 |
 | **07 灵活小窗 (Flexibility)** | `mini.png` | 1239×989 | 1.25:1 (5:4) | 单图卡片 | 紧凑型画中画/迷你悬浮播放器，按原图宽高比完整显示 |
+
+## 使用手册截图占位（待补）
+
+以下截图位于 public/assets/images/docs/，当前为占位图，替换同名文件即可：
+
+| 使用位置 | 截图文件名 | 建议内容 |
+| :--- | :--- | :--- |
+| 网盘与 OpenList | cloud-drives-settings.png | 设置 → 网盘页面，展示 OpenList 引擎状态、代理开关与管理入口 |
+| 网盘与 OpenList | cloud-account-setup.png | 添加云盘账号窗口，展示 8 个网盘图标或某个网盘的表单 |
+| 网盘与 OpenList | cloud-drives-panel.png | 网盘侧栏：已添加的网盘、面包屑与带封面的视频列表 |
+| 播控与快捷导航 | thumbnail-overview.png | 本地长视频的整页缩略图总览页（含页码式时间标签与当前高亮） |

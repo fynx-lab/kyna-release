@@ -16,9 +16,11 @@ Effortlessly manage large collections of TV dramas, anime series, and music trac
 ![Playlist Sidebar](/assets/images/docs/player-playlist.png)
 
 - **Open Playlist**
-  Click the `📑 Playlist` button on the control bar to open the sidebar; the rail on its left switches between Playlist, Network sources and History.
-- **Drag to Reorder**
-  Drag items up and down in the list to reorder playback immediately.
+  Click the `📑 Playlist` button on the control bar to open the sidebar; the rail on its left switches between Playlist, Network sources, History and Cloud drives.
+- **Sorting & Search**
+  Use the toolbar sort menu to reorder by name (ascending or descending) or creation time (oldest or newest first). The search box filters the list live while keeping play, select, and delete actions mapped to the correct item.
+- **Cached Covers**
+  Playlist rows show cached video cover thumbnails; long-video covers and sprite sheets are generated in the background while paused and reused.
 - **Save & Export**
   Export playlists as universal UTF-8 `.m3u8` files with relative paths that stay valid when moved.
 - **Online Lists**

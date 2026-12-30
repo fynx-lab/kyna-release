@@ -20,6 +20,7 @@ Customize your player according to your hardware environment and resolve common 
 - **Hotkeys**: View and customize keyboard shortcut bindings.
 - **File Associations**: Choose system-level default video and audio extensions with the `Play with Kyna Player` context menu.
 - **Network**: HTTP proxy address (`host:port`) used by network sources with proxy enabled to load playlists and play HTTP(S) streams; see [Network Sources & Online Playlists](../network-sources/).
+- **Cloud drives**: Configure the OpenList engine, download or select a local openlist.exe, set independent proxy switches, and manage cloud accounts; see [Cloud Drives & OpenList](../cloud-drives/).
 
 ![Playlist Settings](/assets/images/docs/openfile-playlist-settings.png)
 

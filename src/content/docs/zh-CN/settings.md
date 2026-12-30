@@ -20,6 +20,7 @@ group: "工具与系统设置"
 - **快捷键 (Hotkeys)**：查看与自定义键盘按键绑定。
 - **文件关联 (Associations)**：选择并注册系统级的视频与音频默认关联，右键菜单显示 `Play with Kyna Player`。
 - **网络连接 (Network)**：HTTP 代理地址（`主机名:端口`），供启用了代理的网络源加载播放列表与播放 HTTP(S) 流，详见[网络源与在线播放](../network-sources/)。
+- **网盘 (Cloud drives)**：配置 OpenList 引擎、下载或选择本地 openlist.exe、设置独立代理开关并管理网盘账号，详见[网盘与 OpenList](../cloud-drives/)。
 
 ![播放列表设置](/assets/images/docs/openfile-playlist-settings.png)
 
