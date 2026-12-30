@@ -42,7 +42,7 @@ Kyna Player features an ultra-responsive playback engine with sub-frame seek pre
 
 ## 🖼️ Full Thumbnail Overview
 
-![Thumbnail overview page (screenshot placeholder)](/assets/images/docs/thumbnail-overview.png)
+![Thumbnail overview page](/assets/images/docs/thumbnail-overview.png)
 
 - For **local videos at least 3 minutes long**, a grid-icon **Thumbnail overview** button appears next to the **Thumbnails** button on the left side of the control bar.
 - Click it to open a full-page overview covering the playback area: roughly one evenly sampled frame every 10 seconds, up to 64 thumbnails, arranged in 2–7 responsive columns with scrolling.

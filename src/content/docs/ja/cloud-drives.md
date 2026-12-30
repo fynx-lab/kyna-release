@@ -13,7 +13,7 @@ Kyna Player はローカルで動作する OpenList エンジンを使ってク�
 
 ## ⚙️ はじめての OpenList 設定
 
-![設定 → クラウドドライブ（スクリーンショット差し替え）](/assets/images/docs/cloud-drives-settings.png)
+![設定 → クラウドドライブ](/assets/images/docs/cloud-drives-settings.png)
 
 1. **設定 → クラウドドライブ** を開きます。
 2. 「公式 OpenList をダウンロード」をクリックすると、固定バージョンの公式ビルドをダウンロードして検証します。既存のものを使う場合は「ローカルの openlist.exe を選択」をクリックします。
@@ -27,7 +27,7 @@ Kyna Player はローカルで動作する OpenList エンジンを使ってク�
 
 ## ➕ クラウドアカウントを追加
 
-![クラウドアカウントを追加（スクリーンショット差し替え）](/assets/images/docs/cloud-account-setup.png)
+![クラウドアカウントを追加](/assets/images/docs/cloud-account-setup.png)
 
 **設定 → クラウドドライブ → クラウドアカウントを追加**、またはクラウドドライブサイドバー右上の「＋」をクリックします。
 
@@ -53,7 +53,7 @@ Kyna Player はローカルで動作する OpenList エンジンを使ってク�
 
 ## 🗂️ クラウドドライブを閲覧
 
-![クラウドドライブサイドバー（スクリーンショット差し替え）](/assets/images/docs/cloud-drives-panel.png)
+![クラウドドライブサイドバー](/assets/images/docs/cloud-drives-panel.png)
 
 - プレイリストサイドバー左側の入口バーで「クラウドドライブ」（雲アイコン）をクリックするとパネルが開きます。
 - 上部ツールバーには「クラウドアカウントを追加」「クラウドフォルダーを更新」「OpenList 設定」があります。

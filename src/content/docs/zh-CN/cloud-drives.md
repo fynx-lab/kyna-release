@@ -13,7 +13,7 @@ Kyna Player 通过本机运行的 OpenList 引擎浏览网盘目录并直接播�
 
 ## ⚙️ 首次配置 OpenList
 
-![设置 → 网盘（截图占位）](/assets/images/docs/cloud-drives-settings.png)
+![设置 → 网盘](/assets/images/docs/cloud-drives-settings.png)
 
 1. 打开 **设置 → 网盘**。
 2. 点击「下载官方 OpenList」，Kyna 会下载固定版本的官方 OpenList 并校验完整性；也可以点击「选择本地 openlist.exe」指定本机已有的 OpenList。
@@ -27,7 +27,7 @@ Kyna Player 通过本机运行的 OpenList 引擎浏览网盘目录并直接播�
 
 ## ➕ 添加网盘账号
 
-![添加云盘账号（截图占位）](/assets/images/docs/cloud-account-setup.png)
+![添加云盘账号](/assets/images/docs/cloud-account-setup.png)
 
 点击 **设置 → 网盘 → 添加云盘账号**，或网盘侧栏右上角的「＋」打开向导：
 
@@ -53,7 +53,7 @@ Kyna Player 通过本机运行的 OpenList 引擎浏览网盘目录并直接播�
 
 ## 🗂️ 浏览网盘
 
-![网盘侧栏（截图占位）](/assets/images/docs/cloud-drives-panel.png)
+![网盘侧栏](/assets/images/docs/cloud-drives-panel.png)
 
 - 在播放列表侧栏左侧的入口栏点击「网盘」（云朵图标）即可展开网盘面板。
 - 顶部工具栏提供「添加云盘账号」「刷新云盘目录」与「OpenList 设置」按钮。

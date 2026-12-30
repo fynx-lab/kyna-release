@@ -13,7 +13,7 @@ Kyna Player는 로컬에서 실행되는 OpenList 엔진으로 클라우드 드�
 
 ## ⚙️ OpenList 초기 설정
 
-![설정 → 클라우드 드라이브 (스크린샷 자리표시자)](/assets/images/docs/cloud-drives-settings.png)
+![설정 → 클라우드 드라이브](/assets/images/docs/cloud-drives-settings.png)
 
 1. **설정 → 클라우드 드라이브**를 엽니다.
 2. **공식 OpenList 다운로드**를 클릭하면 Kyna가 고정 버전의 공식 빌드를 다운로드하고 검증합니다. 이미 있는 파일을 사용하려면 **로컬 openlist.exe 선택**을 클릭합니다.
@@ -27,7 +27,7 @@ Kyna Player는 로컬에서 실행되는 OpenList 엔진으로 클라우드 드�
 
 ## ➕ 클라우드 계정 추가
 
-![클라우드 계정 추가 (스크린샷 자리표시자)](/assets/images/docs/cloud-account-setup.png)
+![클라우드 계정 추가](/assets/images/docs/cloud-account-setup.png)
 
 **설정 → 클라우드 드라이브 → 클라우드 계정 추가**를 클릭하거나 클라우드 드라이브 사이드바 오른쪽 위의 **+** 버튼을 누릅니다.
 
@@ -53,7 +53,7 @@ Kyna Player는 로컬에서 실행되는 OpenList 엔진으로 클라우드 드�
 
 ## 🗂️ 클라우드 드라이브 탐색
 
-![클라우드 드라이브 사이드바 (스크린샷 자리표시자)](/assets/images/docs/cloud-drives-panel.png)
+![클라우드 드라이브 사이드바](/assets/images/docs/cloud-drives-panel.png)
 
 - 재생목록 사이드바 왼쪽 입구 막대에서 **클라우드 드라이브**(구름 아이콘)를 클릭하면 패널이 열립니다.
 - 상단 도구 막대에는 **클라우드 계정 추가**, **클라우드 폴더 새로고침**, **OpenList 설정**이 있습니다.

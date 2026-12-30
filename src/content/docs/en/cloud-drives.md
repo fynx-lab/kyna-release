@@ -13,7 +13,7 @@ Kyna Player uses a local OpenList engine to browse cloud drive folders and play 
 
 ## ⚙️ Set Up OpenList
 
-![Settings → Cloud drives (screenshot placeholder)](/assets/images/docs/cloud-drives-settings.png)
+![Settings → Cloud drives](/assets/images/docs/cloud-drives-settings.png)
 
 1. Open **Settings → Cloud drives**.
 2. Click **Download official OpenList**. Kyna downloads the pinned official build and verifies it; you can also click **Choose local openlist.exe** to use an existing copy.
@@ -27,7 +27,7 @@ Kyna Player uses a local OpenList engine to browse cloud drive folders and play 
 
 ## ➕ Add a Cloud Account
 
-![Add cloud account (screenshot placeholder)](/assets/images/docs/cloud-account-setup.png)
+![Add cloud account](/assets/images/docs/cloud-account-setup.png)
 
 Click **Settings → Cloud drives → Add cloud account**, or the **+** button at the top right of the Cloud drives sidebar:
 
@@ -53,7 +53,7 @@ Click **Settings → Cloud drives → Add cloud account**, or the **+** button a
 
 ## 🗂️ Browse Cloud Drives
 
-![Cloud drives sidebar (screenshot placeholder)](/assets/images/docs/cloud-drives-panel.png)
+![Cloud drives sidebar](/assets/images/docs/cloud-drives-panel.png)
 
 - Click **Cloud drives** (cloud icon) on the left rail of the playlist sidebar to open the Cloud drives panel.
 - The toolbar provides **Add cloud account**, **Refresh cloud folder**, and **OpenList settings** actions.
