@@ -139,7 +139,7 @@ export const zhCN: LandingCopy = {
     hdr: { number: '08', eyebrow: '杜比视界与 HDR', title: '杜比视界与 10-bit HDR 色彩映射。', body: '原生支持 Dolby Vision (杜比视界) 动态范围与 HDR 10-bit 视频解析，智能色调映射（Tone Mapping）转为 SDR 显示，在普通屏幕上也能呈现真实饱满的色彩与丰富暗部细节。', screenshot: 'dolby-vision.webp', screenshotAlt: 'Kyna Player 杜比视界与 HDR 色彩映射处理' },
   },
   install: { eyebrow: 'Windows', title: '准备就绪，随时开始。', body: '从 GitHub Releases 下载最新安装程序及其 SHA-256 校验文件。国内网络可使用 Gitee 镜像，镜像只保留最近 3 个稳定版。', download: '下载 Kyna Player', guide: '阅读安装指南 →' },
-  downloadMirror: { label: 'Gitee 国内镜像', href: 'https://gitee.com/z4none/kyna-release/releases/download/v0.2.18/Kyna-Player-v0.2.18-windows-x64.exe' },
+  downloadMirror: { label: 'Gitee 国内镜像', href: 'https://gitee.com/z4none/kyna-release/releases/download/v0.2.21/Kyna-Player-v0.2.21-windows-x64.exe' },
   footer: 'Kyna Player for Windows · 本地媒体，始终留在本地。', screenshots: { add: '添加产品截图' },
   paths: { home: '/zh-CN/', install: '/zh-CN/docs/installation/', docs: '/zh-CN/docs/', alternateHome: '/', alternateInstall: '/docs/installation/' },
 };
